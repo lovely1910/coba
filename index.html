@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HP Store</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family:Arial, sans-serif;
+    }
+
+    body{
+        background:#f5f5f5;
+        color:#333;
+        line-height:1.6;
+    }
+
+    header{
+        background:#1f2937;
+        color:white;
+        text-align:center;
+        padding:40px 20px;
+    }
+
+    .container{
+        max-width:1100px;
+        margin:auto;
+        padding:20px;
+    }
+
+    .card{
+        background:white;
+        padding:25px;
+        border-radius:12px;
+        margin-bottom:20px;
+        box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .products{
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+        gap:20px;
+    }
+
+    .product{
+        background:white;
+        border-radius:12px;
+        overflow:hidden;
+        box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .product img{
+        width:100%;
+        height:180px;
+        object-fit:cover;
+    }
+
+    .product-info{
+        padding:15px;
+    }
+
+    .product-info h3{
+        margin-bottom:10px;
+    }
+
+    footer{
+        background:#1f2937;
+        color:white;
+        text-align:center;
+        padding:15px;
+        margin-top:20px;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>HP Store</h1>
+    <p>Pusat Furniture & Handphone Berkualitas</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>Tentang Kami</h2>
+        <p>
+            HP Store menyediakan berbagai pilihan furniture modern dan handphone
+            terbaru dengan harga yang kompetitif. Kami berkomitmen memberikan
+            produk berkualitas dan pelayanan terbaik untuk pelanggan.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Produk Unggulan</h2>
+
+        <div class="products">
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=600" alt="Sofa">
+                <div class="product-info">
+                    <h3>Sofa Modern</h3>
+                    <p>Nyaman dan elegan untuk ruang tamu Anda.</p>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=600" alt="Meja">
+                <div class="product-info">
+                    <h3>Meja Minimalis</h3>
+                    <p>Desain modern cocok untuk rumah maupun kantor.</p>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600" alt="Handphone">
+                <div class="product-info">
+                    <h3>Smartphone Terbaru</h3>
+                    <p>Performa cepat dengan fitur terkini.</p>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600" alt="Handphone">
+                <div class="product-info">
+                    <h3>Handphone Premium</h3>
+                    <p>Kamera berkualitas tinggi dan desain elegan.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Informasi Toko</h2>
+        <p><strong>Nama Toko:</strong> HP Store</p>
+        <p><strong>Produk:</strong> Furniture & Handphone</p>
+        <p><strong>Jam Operasional:</strong> 09.00 - 22.00 WIB</p>
+        <p><strong>Alamat:</strong> Jl. dimana aja oke</p>
+        <p><strong>Telepon:</strong> 0000-0000-0000</p>
+    </div>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 HP Store. Semua Hak Dilindungi.</p>
+</footer>
+
+</body>
+</html>
